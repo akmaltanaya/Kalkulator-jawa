@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator Jawa</string>
+    <string name="eyebrow">PENANGGALAN JAWA</string>
+    <string name="title">Kalkulator Jawa</string>
+    <string name="subtitle">Hitung hari dan pasaran Jawa dari tanggal Masehi.</string>
+    <string name="label_tanggal">TANGGAL</string>
+    <string name="label_bulan">BULAN</string>
+    <string name="label_tahun">TAHUN</string>
+    <string name="btn_today">Hari Ini</string>
+    <string name="btn_calendar">Kalender</string>
+    <string name="btn_hitung">Hitung Hari &amp; Pasaran</string>
+    <string name="day_min">Min</string>
+    <string name="day_sen">Sen</string>
+    <string name="day_sel">Sel</string>
+    <string name="day_rab">Rab</string>
+    <string name="day_kam">Kam</string>
+    <string name="day_jum">Jum</string>
+    <string name="day_sab">Sab</string>
+    <string name="detail_show">Lihat detail perhitungan</string>
+    <string name="footer">Rumus Julian Day Number · by Akmal</string>
+    <string name="error_empty">Lengkapi tanggal, bulan, dan tahun.</string>
+    <string name="error_invalid">Tanggal tidak valid.</string>
+    <string name="error_not_exist">Tanggal tersebut tidak ada di kalender.</string>
+</resources>

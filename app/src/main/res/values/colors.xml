@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F7F6F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="stroke">#E8E6DF</color>
+    <color name="ink">#1C1917</color>
+    <color name="ink_soft">#44403C</color>
+    <color name="muted">#78716C</color>
+    <color name="faint">#A8A29E</color>
+    <color name="field">#F3F2ED</color>
+    <color name="divider">#EFEDE7</color>
+    <color name="amber">#B45309</color>
+    <color name="gold">#E9B949</color>
+    <color name="error">#DC2626</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ic_launcher_bg">#1C1917</color>
+</resources>

@@ -1,0 +1,13 @@
+# Build output & artefak sementara
+build/
+*.idsig
+
+# Keystore lokal (dibuat ulang otomatis oleh tools/build.sh)
+keystore/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
